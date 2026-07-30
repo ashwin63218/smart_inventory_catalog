@@ -1,0 +1,26 @@
+cat > .gitignore << 'EOF'
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+.env
+
+# Dataset (download from Kaggle instead — see README)
+images/
+styles.csv
+
+# Fine-tuned models and indexes (regenerate via the scripts in README)
+distilbert-inventory-classifier/
+vit-inventory-classifier/
+clip-catalog-index/
+qa-catalog-index/
+ner_patterns.json
+*.index
+checkpoint-*/
+
+# MLflow tracking data
+mlruns/
+mlruns_local/
+mlruns_colab/
+mlflow.db
+EOF
